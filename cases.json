@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-05T23:41:04+00:00",
+ "generated_at": "2026-12-06T23:40:19+00:00",
  "rules": "A case opens at the first game missed in a run of injury absences (box scores, with the listing in effect at each game) and ends with the run, at a game played or missed for another reason; the return is the next game played. Off the latest listing is not a return. Reviewed daily for 7 days, then weekly, until the case ends. College box scores don't say why a player sat out, so there a missed game without a listing can extend a run.",
  "leagues": {
   "nba": {
@@ -72,10 +72,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:15+00:00",
-     "listings": 22,
+     "listings": 23,
      "new_injury": false,
      "review": "weekly"
     },
@@ -161,10 +161,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 21,
+     "listings": 22,
      "new_injury": false,
      "review": "weekly"
     },
@@ -184,10 +184,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:15+00:00",
-     "listings": 23,
+     "listings": 24,
      "new_injury": false,
      "review": "weekly"
     },
@@ -223,8 +223,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "surgery",
-     "games_missed": 22,
-     "last_missed": "2026-12-03",
+     "games_missed": 23,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -253,10 +253,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 21,
+     "listings": 22,
      "new_injury": false,
      "review": "weekly"
     },
@@ -322,10 +322,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 21,
+     "listings": 22,
      "new_injury": false,
      "review": "weekly"
     },
@@ -391,10 +391,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 22,
+     "listings": 23,
      "new_injury": false,
      "review": "weekly"
     },
@@ -529,10 +529,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-04T20:52:20+00:00",
-     "listings": 21,
+     "listings": 22,
      "new_injury": true,
      "review": "weekly"
     },
@@ -568,8 +568,8 @@
      "began_before_observations": false,
      "region": "hamstring",
      "injury_type": "muscle_tendon",
-     "games_missed": 19,
-     "last_missed": "2026-12-02",
+     "games_missed": 20,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -598,10 +598,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:30+00:00",
-     "listings": 19,
+     "listings": 20,
      "new_injury": true,
      "review": "weekly"
     },
@@ -621,10 +621,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:30+00:00",
-     "listings": 19,
+     "listings": 20,
      "new_injury": true,
      "review": "weekly"
     },
@@ -644,10 +644,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:30+00:00",
-     "listings": 19,
+     "listings": 20,
      "new_injury": true,
      "review": "weekly"
     },
@@ -667,10 +667,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:36+00:00",
-     "listings": 19,
+     "listings": 20,
      "new_injury": true,
      "review": "weekly"
     },
@@ -736,10 +736,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:41+00:00",
-     "listings": 18,
+     "listings": 19,
      "new_injury": true,
      "review": "weekly"
     },
@@ -752,8 +752,8 @@
      "began_before_observations": false,
      "region": "back",
      "injury_type": "soreness",
-     "games_missed": 18,
-     "last_missed": "2026-12-02",
+     "games_missed": 19,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -798,8 +798,8 @@
      "began_before_observations": false,
      "region": "ankle",
      "injury_type": "bone",
-     "games_missed": 15,
-     "last_missed": "2026-12-03",
+     "games_missed": 16,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -894,10 +894,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-08T23:39:43+00:00",
-     "listings": 14,
+     "listings": 15,
      "new_injury": true,
      "review": "weekly"
     },
@@ -910,8 +910,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "surgery",
-     "games_missed": 14,
-     "last_missed": "2026-12-02",
+     "games_missed": 15,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -963,10 +963,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-13T23:39:41+00:00",
-     "listings": 11,
+     "listings": 12,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1009,10 +1009,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-12T23:40:12+00:00",
-     "listings": 11,
+     "listings": 12,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1025,8 +1025,8 @@
      "began_before_observations": false,
      "region": "foot",
      "injury_type": "bone",
-     "games_missed": 10,
-     "last_missed": "2026-12-02",
+     "games_missed": 11,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1055,10 +1055,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-16T23:40:00+00:00",
-     "listings": 10,
+     "listings": 11,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1071,8 +1071,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "soreness",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1123,11 +1123,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
+      "status": "Questionable",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-18T23:39:59+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1155,29 +1155,6 @@
      "review": "weekly"
     },
     {
-     "id": "nba-1643536-20261120",
-     "player_id": 1643536,
-     "player": "Ebuka Okorie",
-     "team": "DET",
-     "opened": "2026-11-20",
-     "began_before_observations": false,
-     "region": "trunk",
-     "injury_type": "muscle_tendon",
-     "games_missed": 7,
-     "last_missed": "2026-12-02",
-     "returned": null,
-     "state": "listed",
-     "ended_with": null,
-     "latest_listing": {
-      "status": "Available",
-      "game_date": "2026-12-05"
-     },
-     "first_observed": "2026-11-19T23:40:02+00:00",
-     "listings": 8,
-     "new_injury": true,
-     "review": "weekly"
-    },
-    {
      "id": "nba-203924-20261121",
      "player_id": 203924,
      "player": "Jerami Grant",
@@ -1186,8 +1163,8 @@
      "began_before_observations": false,
      "region": "calf",
      "injury_type": "muscle_tendon",
-     "games_missed": 7,
-     "last_missed": "2026-12-02",
+     "games_missed": 8,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1209,8 +1186,8 @@
      "began_before_observations": false,
      "region": "ankle",
      "injury_type": "ligament",
-     "games_missed": 7,
-     "last_missed": "2026-12-02",
+     "games_missed": 8,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1238,11 +1215,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-03"
+      "status": "Doubtful",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
-     "listings": 6,
+     "listings": 7,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1262,10 +1239,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
-     "listings": 6,
+     "listings": 7,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1285,10 +1262,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
-     "listings": 6,
+     "listings": 7,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1308,10 +1285,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-25T23:39:48+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1351,10 +1328,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-27T23:39:42+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1367,8 +1344,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "muscle_tendon",
-     "games_missed": 4,
-     "last_missed": "2026-12-02",
+     "games_missed": 5,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1390,8 +1367,8 @@
      "began_before_observations": false,
      "region": "ankle",
      "injury_type": "ligament",
-     "games_missed": 4,
-     "last_missed": "2026-12-03",
+     "games_missed": 5,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -1420,10 +1397,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-29T23:39:40+00:00",
-     "listings": 3,
+     "listings": 4,
      "new_injury": true,
      "review": "daily"
     },
@@ -1443,10 +1420,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-30T23:40:11+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -1485,12 +1462,9 @@
      "games_missed": 2,
      "last_missed": "2026-12-02",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-30T23:40:11+00:00",
      "listings": 2,
      "new_injury": true,
@@ -1511,11 +1485,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-01"
+      "status": "Available",
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-30T23:40:11+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -1535,10 +1509,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-30T23:40:11+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -1577,12 +1551,9 @@
      "games_missed": 1,
      "last_missed": "2026-12-02",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
@@ -1600,12 +1571,9 @@
      "games_missed": 1,
      "last_missed": "2026-12-02",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
@@ -1623,12 +1591,9 @@
      "games_missed": 1,
      "last_missed": "2026-12-02",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
@@ -1649,11 +1614,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
+      "status": "Questionable",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
-     "listings": 1,
+     "listings": 2,
      "new_injury": true,
      "review": "daily"
     },
@@ -1692,12 +1657,9 @@
      "games_missed": 1,
      "last_missed": "2026-12-02",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
@@ -1719,9 +1681,32 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-12-03T23:42:19+00:00",
+     "listings": 2,
+     "new_injury": true,
+     "review": "daily"
+    },
+    {
+     "id": "nba-201950-20261205",
+     "player_id": 201950,
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "opened": "2026-12-05",
+     "began_before_observations": false,
+     "region": "shoulder",
+     "injury_type": "soreness",
+     "games_missed": 1,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-05"
+     },
+     "first_observed": "2026-12-05T23:39:27+00:00",
      "listings": 1,
      "new_injury": true,
      "review": "daily"
@@ -1803,7 +1788,10 @@
      "returned": "2026-11-13",
      "state": "returned",
      "ended_with": "non_medical",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-04T20:52:15+00:00",
      "listings": 9,
      "new_injury": false,
@@ -1863,10 +1851,7 @@
      "returned": "2026-11-07",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:18+00:00",
      "listings": 9,
      "new_injury": false,
@@ -1886,10 +1871,7 @@
      "returned": "2026-11-23",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:18+00:00",
      "listings": 15,
      "new_injury": false,
@@ -2400,7 +2382,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
      "listings": 13,
@@ -2461,7 +2443,10 @@
      "returned": "2026-11-01",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-04T20:52:18+00:00",
      "listings": 6,
      "new_injury": false,
@@ -2704,10 +2689,7 @@
      "returned": "2026-11-14",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:25+00:00",
      "listings": 11,
      "new_injury": true,
@@ -3032,7 +3014,7 @@
      "ended_with": "management",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-04T20:52:33+00:00",
      "listings": 1,
@@ -3075,7 +3057,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T20:52:36+00:00",
      "listings": 1,
@@ -3116,10 +3098,7 @@
      "returned": "2026-10-30",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:36+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3139,10 +3118,7 @@
      "returned": "2026-12-01",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:36+00:00",
      "listings": 16,
      "new_injury": true,
@@ -3224,7 +3200,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-04T20:52:36+00:00",
      "listings": 1,
@@ -3265,7 +3241,10 @@
      "returned": "2026-10-31",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Questionable",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-04T20:52:38+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3371,7 +3350,10 @@
      "returned": "2026-11-11",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Probable",
+      "game_date": "2026-12-07"
+     },
      "first_observed": "2026-11-04T20:52:38+00:00",
      "listings": 6,
      "new_injury": true,
@@ -3451,10 +3433,7 @@
      "returned": "2026-11-02",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:43+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3614,10 +3593,7 @@
      "returned": "2026-11-04",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:48+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3800,7 +3776,10 @@
      "returned": null,
      "state": "ended",
      "ended_with": "non_medical",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-04T23:40:22+00:00",
      "listings": 1,
      "new_injury": false,
@@ -3860,10 +3839,7 @@
      "returned": "2026-11-06",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T23:40:22+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3925,7 +3901,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-04T23:40:22+00:00",
      "listings": 7,
@@ -4049,10 +4025,7 @@
      "returned": "2026-11-11",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-06T23:40:00+00:00",
      "listings": 2,
      "new_injury": true,
@@ -4072,10 +4045,7 @@
      "returned": "2026-11-15",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-06T23:40:00+00:00",
      "listings": 4,
      "new_injury": true,
@@ -4136,8 +4106,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-03"
+      "status": "Doubtful",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-08T23:39:43+00:00",
      "listings": 2,
@@ -4240,7 +4210,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Available",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-09T23:39:47+00:00",
      "listings": 2,
@@ -4281,10 +4251,7 @@
      "returned": "2026-11-20",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-09T23:39:47+00:00",
      "listings": 6,
      "new_injury": true,
@@ -4464,7 +4431,10 @@
      "returned": "2026-11-17",
      "state": "returned",
      "ended_with": "coach",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-10T23:39:41+00:00",
      "listings": 1,
      "new_injury": true,
@@ -4505,8 +4475,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
+      "status": "Questionable",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-11T23:39:48+00:00",
      "listings": 1,
@@ -4589,7 +4559,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-11T23:39:48+00:00",
      "listings": 1,
@@ -4632,7 +4602,7 @@
      "ended_with": "non_medical",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-03"
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-11T23:39:48+00:00",
      "listings": 5,
@@ -4777,8 +4747,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
+      "status": "Questionable",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-15T23:40:21+00:00",
      "listings": 7,
@@ -5290,7 +5260,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-19T23:40:02+00:00",
      "listings": 1,
@@ -5411,7 +5381,10 @@
      "returned": null,
      "state": "ended",
      "ended_with": "coach",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-06"
+     },
      "first_observed": "2026-11-20T23:40:05+00:00",
      "listings": 6,
      "new_injury": true,
@@ -5431,12 +5404,32 @@
      "returned": "2026-11-23",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-19T23:40:02+00:00",
      "listings": 1,
+     "new_injury": true,
+     "review": null
+    },
+    {
+     "id": "nba-1643536-20261120",
+     "player_id": 1643536,
+     "player": "Ebuka Okorie",
+     "team": "DET",
+     "opened": "2026-11-20",
+     "began_before_observations": false,
+     "region": "trunk",
+     "injury_type": "muscle_tendon",
+     "games_missed": 7,
+     "last_missed": "2026-12-02",
+     "returned": null,
+     "state": "ended",
+     "ended_with": "coach",
+     "latest_listing": {
+      "status": "Available",
+      "game_date": "2026-12-05"
+     },
+     "first_observed": "2026-11-19T23:40:02+00:00",
+     "listings": 7,
      "new_injury": true,
      "review": null
     },
@@ -5478,7 +5471,7 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Questionable",
+      "status": "Out",
       "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-20T23:40:05+00:00",
@@ -5520,10 +5513,7 @@
      "returned": "2026-11-23",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-21T23:39:29+00:00",
      "listings": 1,
      "new_injury": true,
@@ -5544,8 +5534,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Available",
-      "game_date": "2026-12-03"
+      "status": "Questionable",
+      "game_date": "2026-12-07"
      },
      "first_observed": "2026-11-21T23:39:29+00:00",
      "listings": 1,
@@ -5566,10 +5556,7 @@
      "returned": "2026-11-28",
      "state": "returned",
      "ended_with": "management",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-21T23:39:29+00:00",
      "listings": 2,
      "new_injury": true,
@@ -5813,8 +5800,8 @@
      "state": "ended",
      "ended_with": "non_medical",
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-02"
+      "status": "Available",
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-27T23:39:42+00:00",
      "listings": 3,
@@ -5935,10 +5922,7 @@
      "returned": "2026-12-02",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-28T23:39:57+00:00",
      "listings": 2,
      "new_injury": true,
@@ -6020,7 +6004,7 @@
      "ended_with": "management",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-02"
+      "game_date": "2026-12-06"
      },
      "first_observed": "2026-11-29T23:39:40+00:00",
      "listings": 2,
@@ -6101,10 +6085,7 @@
      "returned": "2026-12-02",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-30T23:40:11+00:00",
      "listings": 1,
      "new_injury": true,
@@ -6124,10 +6105,7 @@
      "returned": "2026-12-02",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-02"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-30T23:40:11+00:00",
      "listings": 1,
      "new_injury": true,
@@ -6147,10 +6125,7 @@
      "returned": "2026-12-03",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Available",
-      "game_date": "2026-12-03"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-30T23:40:11+00:00",
      "listings": 1,
      "new_injury": true,
@@ -6179,14 +6154,34 @@
    ],
    "upcoming": [
     {
-     "player_id": 201950,
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "game_date": "2026-12-05",
+     "player_id": 1628384,
+     "player": "OG Anunoby",
+     "team": "NYK",
+     "game_date": "2026-12-06",
      "status": "Out",
-     "region": "shoulder",
-     "injury_type": "soreness",
-     "first_observed": "2026-12-05T23:39:27+00:00"
+     "region": "hamstring",
+     "injury_type": "muscle_tendon",
+     "first_observed": "2026-12-06T23:39:50+00:00"
+    },
+    {
+     "player_id": 1631218,
+     "player": "Trayce Jackson-Davis",
+     "team": "TOR",
+     "game_date": "2026-12-07",
+     "status": "Out",
+     "region": "ankle",
+     "injury_type": "ligament",
+     "first_observed": "2026-12-06T23:39:50+00:00"
+    },
+    {
+     "player_id": 1631245,
+     "player": "Quenton Jackson",
+     "team": "IND",
+     "game_date": "2026-12-07",
+     "status": "Out",
+     "region": "foot",
+     "injury_type": "bone",
+     "first_observed": "2026-12-06T23:39:50+00:00"
     }
    ],
    "review": {
@@ -6196,8 +6191,8 @@
     ]
    },
    "observations_from": "2026-10-20",
-   "box_scores_through": "2026-12-04",
-   "reports": 47
+   "box_scores_through": "2026-12-05",
+   "reports": 48
   },
   "wnba": {
    "season": null,
@@ -6221,32 +6216,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
-     "returned": null,
-     "state": "listed",
-     "ended_with": null,
-     "latest_listing": {
-      "status": "out",
-      "observed": "2026-12-05"
-     },
-     "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
-     "new_injury": false,
-     "review": "weekly"
-    },
-    {
-     "id": "ncaa-mbb-4869762-20261102",
-     "player_id": 4869762,
-     "player": "Marcus Allen",
-     "team": "Miami",
-     "conference": "ACC",
-     "opened": "2026-11-02",
-     "began_before_observations": true,
-     "region": "knee",
-     "injury_type": "other",
      "games_missed": 10,
-     "last_missed": "2026-12-02",
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6260,6 +6231,30 @@
      "review": "weekly"
     },
     {
+     "id": "ncaa-mbb-4869762-20261102",
+     "player_id": 4869762,
+     "player": "Marcus Allen",
+     "team": "Miami",
+     "conference": "ACC",
+     "opened": "2026-11-02",
+     "began_before_observations": true,
+     "region": "knee",
+     "injury_type": "other",
+     "games_missed": 11,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-11-04T02:58:18+00:00",
+     "listings": 10,
+     "new_injury": false,
+     "review": "weekly"
+    },
+    {
      "id": "ncaa-mbb-4873145-20261102",
      "player_id": 4873145,
      "player": "Donnie Freeman",
@@ -6269,8 +6264,8 @@
      "began_before_observations": true,
      "region": "achilles",
      "injury_type": "muscle_tendon",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6279,7 +6274,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6293,8 +6288,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6303,7 +6298,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6341,8 +6336,8 @@
      "began_before_observations": true,
      "region": "calf",
      "injury_type": "muscle_tendon",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6351,7 +6346,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6365,8 +6360,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6375,7 +6370,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 3,
+     "listings": 4,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6389,8 +6384,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6399,7 +6394,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6413,8 +6408,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6423,7 +6418,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6461,8 +6456,8 @@
      "began_before_observations": true,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6471,7 +6466,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6500,27 +6495,6 @@
      "review": "weekly"
     },
     {
-     "id": "ncaa-mbb-5177122-20261102",
-     "player_id": 5177122,
-     "player": "De'Shayne Montgomery",
-     "team": "Louisville",
-     "conference": "ACC",
-     "opened": "2026-11-02",
-     "began_before_observations": true,
-     "region": "foot",
-     "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
-     "returned": null,
-     "state": "off_report",
-     "ended_with": null,
-     "latest_listing": null,
-     "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
-     "new_injury": false,
-     "review": "weekly"
-    },
-    {
      "id": "ncaa-mbb-5177227-20261102",
      "player_id": 5177227,
      "player": "Gabe Dynes",
@@ -6530,8 +6504,8 @@
      "began_before_observations": true,
      "region": "shoulder",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6540,7 +6514,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6578,8 +6552,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6588,7 +6562,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6626,8 +6600,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6636,7 +6610,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6650,8 +6624,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 10,
-     "last_missed": "2026-12-02",
+     "games_missed": 11,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6660,7 +6634,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 9,
+     "listings": 10,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6698,8 +6672,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6708,7 +6682,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6794,8 +6768,8 @@
      "began_before_observations": true,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6804,7 +6778,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6818,8 +6792,8 @@
      "began_before_observations": true,
      "region": "shoulder",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6828,7 +6802,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6842,8 +6816,8 @@
      "began_before_observations": true,
      "region": "other",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-11-30",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6852,7 +6826,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6866,8 +6840,8 @@
      "began_before_observations": true,
      "region": "shoulder",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6876,7 +6850,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6890,8 +6864,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "off_report",
      "ended_with": null,
@@ -6911,8 +6885,8 @@
      "began_before_observations": true,
      "region": "achilles",
      "injury_type": "muscle_tendon",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6921,7 +6895,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6935,8 +6909,8 @@
      "began_before_observations": true,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6945,7 +6919,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -6983,8 +6957,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-02",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -6993,7 +6967,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7103,8 +7077,8 @@
      "began_before_observations": true,
      "region": "shoulder",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-01",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7113,7 +7087,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7127,8 +7101,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-11-29",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7137,7 +7111,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7175,8 +7149,8 @@
      "began_before_observations": true,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-01",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7185,7 +7159,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 9,
+     "listings": 10,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7220,8 +7194,8 @@
      "began_before_observations": true,
      "region": "hamstring",
      "injury_type": "muscle_tendon",
-     "games_missed": 8,
-     "last_missed": "2026-12-02",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7230,7 +7204,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7244,8 +7218,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-02",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7254,7 +7228,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7340,8 +7314,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-11-27",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7350,7 +7324,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-06T23:40:00+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7412,8 +7386,8 @@
      "began_before_observations": true,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-11-29",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7422,7 +7396,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 9,
+     "listings": 10,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7436,8 +7410,8 @@
      "began_before_observations": true,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-11-30",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7446,7 +7420,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 9,
+     "listings": 10,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7460,8 +7434,8 @@
      "began_before_observations": true,
      "region": "achilles",
      "injury_type": "muscle_tendon",
-     "games_missed": 9,
-     "last_missed": "2026-11-29",
+     "games_missed": 10,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7470,7 +7444,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 9,
+     "listings": 10,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7508,8 +7482,8 @@
      "began_before_observations": false,
      "region": "hand",
      "injury_type": "other",
-     "games_missed": 7,
-     "last_missed": "2026-12-01",
+     "games_missed": 8,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7518,7 +7492,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-06T23:40:00+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7532,8 +7506,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 7,
-     "last_missed": "2026-11-28",
+     "games_missed": 8,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7542,7 +7516,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-05T23:39:38+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7556,8 +7530,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-11-28",
+     "games_missed": 9,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7566,7 +7540,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-07T23:40:02+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7604,8 +7578,8 @@
      "began_before_observations": false,
      "region": "hand",
      "injury_type": "other",
-     "games_missed": 7,
-     "last_missed": "2026-12-02",
+     "games_missed": 8,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7614,7 +7588,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-11T23:39:48+00:00",
-     "listings": 7,
+     "listings": 8,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7643,27 +7617,6 @@
      "review": "weekly"
     },
     {
-     "id": "ncaa-mbb-5175058-20261114",
-     "player_id": 5175058,
-     "player": "Devin Vanterpool",
-     "team": "Providence",
-     "conference": "Big East",
-     "opened": "2026-11-14",
-     "began_before_observations": false,
-     "region": "shoulder",
-     "injury_type": "other",
-     "games_missed": 6,
-     "last_missed": "2026-12-01",
-     "returned": null,
-     "state": "off_report",
-     "ended_with": null,
-     "latest_listing": null,
-     "first_observed": "2026-11-14T23:39:44+00:00",
-     "listings": 6,
-     "new_injury": true,
-     "review": "weekly"
-    },
-    {
      "id": "ncaa-mbb-5174631-20261116",
      "player_id": 5174631,
      "player": "Ryan Soulis",
@@ -7673,8 +7626,8 @@
      "began_before_observations": false,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 5,
-     "last_missed": "2026-12-01",
+     "games_missed": 6,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7683,7 +7636,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-17T23:39:46+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7697,8 +7650,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 6,
-     "last_missed": "2026-11-28",
+     "games_missed": 7,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7707,7 +7660,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-18T23:39:59+00:00",
-     "listings": 5,
+     "listings": 6,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7769,8 +7722,8 @@
      "began_before_observations": false,
      "region": "ankle",
      "injury_type": "other",
-     "games_missed": 4,
-     "last_missed": "2026-12-01",
+     "games_missed": 5,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7779,7 +7732,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-17T23:39:46+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7841,8 +7794,8 @@
      "began_before_observations": false,
      "region": "ankle",
      "injury_type": "other",
-     "games_missed": 4,
-     "last_missed": "2026-12-02",
+     "games_missed": 5,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7851,7 +7804,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-20T23:40:05+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7889,8 +7842,8 @@
      "began_before_observations": false,
      "region": "calf",
      "injury_type": "muscle_tendon",
-     "games_missed": 5,
-     "last_missed": "2026-12-02",
+     "games_missed": 6,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7899,7 +7852,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-24T23:39:57+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7913,8 +7866,8 @@
      "began_before_observations": false,
      "region": "other",
      "injury_type": "other",
-     "games_missed": 5,
-     "last_missed": "2026-12-01",
+     "games_missed": 6,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7923,7 +7876,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-21T23:39:29+00:00",
-     "listings": 5,
+     "listings": 6,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7961,8 +7914,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 4,
-     "last_missed": "2026-12-02",
+     "games_missed": 5,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7971,7 +7924,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-25T23:39:48+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7985,8 +7938,8 @@
      "began_before_observations": false,
      "region": "foot",
      "injury_type": "other",
-     "games_missed": 2,
-     "last_missed": "2026-12-01",
+     "games_missed": 3,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -7995,52 +7948,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
-     "listings": 2,
-     "new_injury": true,
-     "review": "weekly"
-    },
-    {
-     "id": "ncaa-mbb-5105594-20261126",
-     "player_id": 5105594,
-     "player": "Tae Davis",
-     "team": "Oklahoma",
-     "conference": "SEC",
-     "opened": "2026-11-26",
-     "began_before_observations": true,
-     "region": "foot",
-     "injury_type": "other",
-     "games_missed": 2,
-     "last_missed": "2026-12-01",
-     "returned": null,
-     "state": "listed",
-     "ended_with": null,
-     "latest_listing": {
-      "status": "out",
-      "observed": "2026-12-05"
-     },
-     "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 7,
-     "new_injury": false,
-     "review": "weekly"
-    },
-    {
-     "id": "ncaa-mbb-5105836-20261127",
-     "player_id": 5105836,
-     "player": "Roddy Gayle Jr.",
-     "team": "Michigan",
-     "conference": "Big Ten",
-     "opened": "2026-11-27",
-     "began_before_observations": false,
-     "region": "foot",
-     "injury_type": "other",
-     "games_missed": 2,
-     "last_missed": "2026-12-01",
-     "returned": null,
-     "state": "off_report",
-     "ended_with": null,
-     "latest_listing": null,
-     "first_observed": "2026-11-26T23:40:06+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "weekly"
     },
@@ -8102,8 +8010,8 @@
      "began_before_observations": false,
      "region": "leg",
      "injury_type": "other",
-     "games_missed": 2,
-     "last_missed": "2026-12-01",
+     "games_missed": 3,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -8112,7 +8020,7 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-28T23:39:57+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -8150,8 +8058,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 1,
-     "last_missed": "2026-12-01",
+     "games_missed": 2,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -8160,27 +8068,30 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-12-01T23:41:45+00:00",
-     "listings": 1,
+     "listings": 2,
      "new_injury": true,
      "review": "daily"
     },
     {
-     "id": "ncaa-mbb-5101660-20261202",
-     "player_id": 5101660,
-     "player": "Chase McCarty",
-     "team": "Houston",
-     "conference": "Big 12",
-     "opened": "2026-12-02",
+     "id": "ncaa-mbb-5459468-20261201",
+     "player_id": 5459468,
+     "player": "Clyde Walters",
+     "team": "Providence",
+     "conference": "Big East",
+     "opened": "2026-12-01",
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 1,
-     "last_missed": "2026-12-02",
+     "games_missed": 2,
+     "last_missed": "2026-12-05",
      "returned": null,
-     "state": "off_report",
+     "state": "listed",
      "ended_with": null,
-     "latest_listing": null,
-     "first_observed": "2026-11-29T23:39:40+00:00",
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
      "review": "daily"
@@ -8195,8 +8106,8 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 1,
-     "last_missed": "2026-12-02",
+     "games_missed": 2,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -8205,6 +8116,30 @@
       "observed": "2026-12-05"
      },
      "first_observed": "2026-11-29T23:39:40+00:00",
+     "listings": 2,
+     "new_injury": true,
+     "review": "daily"
+    },
+    {
+     "id": "ncaa-mbb-5191367-20261202",
+     "player_id": 5191367,
+     "player": "Conrad Luczynski",
+     "team": "Central Michigan",
+     "conference": "Mid-American",
+     "opened": "2026-12-02",
+     "began_before_observations": false,
+     "region": "knee",
+     "injury_type": "other",
+     "games_missed": 2,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "questionable",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
      "new_injury": true,
      "review": "daily"
@@ -8221,6 +8156,102 @@
      "injury_type": "other",
      "games_missed": 1,
      "last_missed": "2026-12-04",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-04T23:39:29+00:00",
+     "listings": 1,
+     "new_injury": true,
+     "review": "daily"
+    },
+    {
+     "id": "ncaa-mbb-4848629-20261205",
+     "player_id": 4848629,
+     "player": "Jahmere Tripp",
+     "team": "Rhode Island",
+     "conference": "Atlantic 10",
+     "opened": "2026-12-05",
+     "began_before_observations": false,
+     "region": "ankle",
+     "injury_type": "other",
+     "games_missed": 1,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-05T23:39:27+00:00",
+     "listings": 1,
+     "new_injury": true,
+     "review": "daily"
+    },
+    {
+     "id": "ncaa-mbb-4873208-20261205",
+     "player_id": 4873208,
+     "player": "AJ Swinton",
+     "team": "Florida State",
+     "conference": "ACC",
+     "opened": "2026-12-05",
+     "began_before_observations": false,
+     "region": "knee",
+     "injury_type": "other",
+     "games_missed": 1,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-03T22:16:37+00:00",
+     "listings": 1,
+     "new_injury": false,
+     "review": "daily"
+    },
+    {
+     "id": "ncaa-mbb-5044386-20261205",
+     "player_id": 5044386,
+     "player": "Zsombor Maronka",
+     "team": "St. John's",
+     "conference": "Big East",
+     "opened": "2026-12-05",
+     "began_before_observations": false,
+     "region": "foot",
+     "injury_type": "other",
+     "games_missed": 1,
+     "last_missed": "2026-12-05",
+     "returned": null,
+     "state": "listed",
+     "ended_with": null,
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-12-03T22:16:37+00:00",
+     "listings": 1,
+     "new_injury": true,
+     "review": "daily"
+    },
+    {
+     "id": "ncaa-mbb-5239562-20261205",
+     "player_id": 5239562,
+     "player": "Jesse McCulloch",
+     "team": "Michigan State",
+     "conference": "Big Ten",
+     "opened": "2026-12-05",
+     "began_before_observations": false,
+     "region": "knee",
+     "injury_type": "other",
+     "games_missed": 1,
+     "last_missed": "2026-12-05",
      "returned": null,
      "state": "listed",
      "ended_with": null,
@@ -8401,6 +8432,27 @@
      "latest_listing": null,
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 7,
+     "new_injury": false,
+     "review": null
+    },
+    {
+     "id": "ncaa-mbb-5177122-20261102",
+     "player_id": 5177122,
+     "player": "De'Shayne Montgomery",
+     "team": "Louisville",
+     "conference": "ACC",
+     "opened": "2026-11-02",
+     "began_before_observations": true,
+     "region": "foot",
+     "injury_type": "other",
+     "games_missed": 9,
+     "last_missed": "2026-12-01",
+     "returned": "2026-12-05",
+     "state": "returned",
+     "ended_with": "played",
+     "latest_listing": null,
+     "first_observed": "2026-11-04T02:58:18+00:00",
+     "listings": 8,
      "new_injury": false,
      "review": null
     },
@@ -9035,6 +9087,27 @@
      "review": null
     },
     {
+     "id": "ncaa-mbb-5175058-20261114",
+     "player_id": 5175058,
+     "player": "Devin Vanterpool",
+     "team": "Providence",
+     "conference": "Big East",
+     "opened": "2026-11-14",
+     "began_before_observations": false,
+     "region": "shoulder",
+     "injury_type": "other",
+     "games_missed": 6,
+     "last_missed": "2026-12-01",
+     "returned": "2026-12-05",
+     "state": "returned",
+     "ended_with": "played",
+     "latest_listing": null,
+     "first_observed": "2026-11-14T23:39:44+00:00",
+     "listings": 6,
+     "new_injury": true,
+     "review": null
+    },
+    {
      "id": "ncaa-mbb-4433285-20261115",
      "player_id": 4433285,
      "player": "Mark Mitchell Jr.",
@@ -9272,6 +9345,30 @@
      "review": null
     },
     {
+     "id": "ncaa-mbb-5105594-20261126",
+     "player_id": 5105594,
+     "player": "Tae Davis",
+     "team": "Oklahoma",
+     "conference": "SEC",
+     "opened": "2026-11-26",
+     "began_before_observations": true,
+     "region": "foot",
+     "injury_type": "other",
+     "games_missed": 2,
+     "last_missed": "2026-12-01",
+     "returned": null,
+     "state": "ended",
+     "ended_with": "non_medical",
+     "latest_listing": {
+      "status": "out",
+      "observed": "2026-12-05"
+     },
+     "first_observed": "2026-11-04T02:58:18+00:00",
+     "listings": 7,
+     "new_injury": false,
+     "review": null
+    },
+    {
      "id": "ncaa-mbb-5142723-20261126",
      "player_id": 5142723,
      "player": "Caleb Gaskins",
@@ -9312,6 +9409,48 @@
      "listings": 1,
      "new_injury": true,
      "review": null
+    },
+    {
+     "id": "ncaa-mbb-5105836-20261127",
+     "player_id": 5105836,
+     "player": "Roddy Gayle Jr.",
+     "team": "Michigan",
+     "conference": "Big Ten",
+     "opened": "2026-11-27",
+     "began_before_observations": false,
+     "region": "foot",
+     "injury_type": "other",
+     "games_missed": 2,
+     "last_missed": "2026-12-01",
+     "returned": "2026-12-05",
+     "state": "returned",
+     "ended_with": "played",
+     "latest_listing": null,
+     "first_observed": "2026-11-26T23:40:06+00:00",
+     "listings": 2,
+     "new_injury": true,
+     "review": null
+    },
+    {
+     "id": "ncaa-mbb-5101660-20261202",
+     "player_id": 5101660,
+     "player": "Chase McCarty",
+     "team": "Houston",
+     "conference": "Big 12",
+     "opened": "2026-12-02",
+     "began_before_observations": false,
+     "region": "knee",
+     "injury_type": "other",
+     "games_missed": 1,
+     "last_missed": "2026-12-02",
+     "returned": "2026-12-05",
+     "state": "returned",
+     "ended_with": "played",
+     "latest_listing": null,
+     "first_observed": "2026-11-29T23:39:40+00:00",
+     "listings": 1,
+     "new_injury": true,
+     "review": null
     }
    ],
    "upcoming": [
@@ -9319,15 +9458,6 @@
      "player_id": 4683785,
      "player": "Simeon Wilcher",
      "team": "Seton Hall",
-     "status": "out",
-     "region": "ankle",
-     "injury_type": "other",
-     "first_observed": "2026-12-05T23:39:27+00:00"
-    },
-    {
-     "player_id": 4848629,
-     "player": "Jahmere Tripp",
-     "team": "Rhode Island",
      "status": "out",
      "region": "ankle",
      "injury_type": "other",
@@ -9343,36 +9473,9 @@
      "first_observed": "2026-12-05T23:39:27+00:00"
     },
     {
-     "player_id": 4873208,
-     "player": "AJ Swinton",
-     "team": "Florida State",
-     "status": "out",
-     "region": "knee",
-     "injury_type": "other",
-     "first_observed": "2026-11-04T02:58:18+00:00"
-    },
-    {
-     "player_id": 5044386,
-     "player": "Zsombor Maronka",
-     "team": "St. John's",
-     "status": "out",
-     "region": "foot",
-     "injury_type": "other",
-     "first_observed": "2026-12-03T22:16:37+00:00"
-    },
-    {
      "player_id": 5313662,
      "player": "Isaiah Malone",
      "team": "UCF",
-     "status": "out",
-     "region": "knee",
-     "injury_type": "other",
-     "first_observed": "2026-12-03T22:16:37+00:00"
-    },
-    {
-     "player_id": 5459468,
-     "player": "Clyde Walters",
-     "team": "Providence",
      "status": "out",
      "region": "knee",
      "injury_type": "other",
@@ -9406,12 +9509,11 @@
      "Moe Odum (San Jose State) -> Maurice Odum, by last_initial"
     ],
     "listed_out_but_playing": [
-     "Jesse McCulloch (Michigan State)",
      "Seth Trimble (Louisville)"
     ]
    },
    "observations_from": "2026-11-03",
-   "box_scores_through": "2026-12-04",
+   "box_scores_through": "2026-12-05",
    "snapshots": 40,
    "listings_now": 148,
    "matched_now": 134
