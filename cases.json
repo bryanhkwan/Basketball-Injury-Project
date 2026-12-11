@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-10T23:41:49+00:00",
+ "generated_at": "2026-12-11T23:41:40+00:00",
  "rules": "A case opens at the first game missed in a run of injury absences (box scores, with the listing in effect at each game) and ends with the run, at a game played or missed for another reason; the return is the next game played. Off the latest listing is not a return. Reviewed daily for 7 days, then weekly, until the case ends. College box scores don't say why a player sat out, so there a missed game without a listing can extend a run.",
  "leagues": {
   "nba": {
@@ -49,10 +49,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 25,
+     "listings": 26,
      "new_injury": false,
      "review": "weekly"
     },
@@ -138,10 +138,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 23,
+     "listings": 24,
      "new_injury": false,
      "review": "weekly"
     },
@@ -207,10 +207,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:18+00:00",
-     "listings": 23,
+     "listings": 24,
      "new_injury": false,
      "review": "weekly"
     },
@@ -345,10 +345,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 24,
+     "listings": 25,
      "new_injury": false,
      "review": "weekly"
     },
@@ -391,10 +391,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 24,
+     "listings": 25,
      "new_injury": false,
      "review": "weekly"
     },
@@ -414,10 +414,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:15+00:00",
-     "listings": 22,
+     "listings": 23,
      "new_injury": false,
      "review": "weekly"
     },
@@ -460,10 +460,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:15+00:00",
-     "listings": 22,
+     "listings": 23,
      "new_injury": false,
      "review": "weekly"
     },
@@ -483,10 +483,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 24,
+     "listings": 25,
      "new_injury": false,
      "review": "weekly"
     },
@@ -529,10 +529,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:25+00:00",
-     "listings": 20,
+     "listings": 21,
      "new_injury": true,
      "review": "weekly"
     },
@@ -667,10 +667,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 20,
+     "listings": 21,
      "new_injury": true,
      "review": "weekly"
     },
@@ -867,12 +867,9 @@
      "games_missed": 11,
      "last_missed": "2026-12-06",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-12T23:40:12+00:00",
      "listings": 12,
      "new_injury": true,
@@ -1256,10 +1253,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-30T23:40:11+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1325,10 +1322,10 @@
      "ended_with": null,
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-12-01T23:41:45+00:00",
-     "listings": 4,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -1396,7 +1393,7 @@
      "first_observed": "2026-12-03T23:42:19+00:00",
      "listings": 3,
      "new_injury": true,
-     "review": "daily"
+     "review": "weekly"
     },
     {
      "id": "nba-201950-20261205",
@@ -1436,11 +1433,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-10"
+      "status": "Questionable",
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-12-05T23:39:27+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -1459,11 +1456,11 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-10"
+      "status": "Available",
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-12-06T23:39:50+00:00",
-     "listings": 2,
+     "listings": 3,
      "new_injury": true,
      "review": "daily"
     },
@@ -1479,12 +1476,9 @@
      "games_missed": 1,
      "last_missed": "2026-12-07",
      "returned": null,
-     "state": "listed",
+     "state": "off_report",
      "ended_with": null,
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-12-07T23:39:19+00:00",
      "listings": 2,
      "new_injury": true,
@@ -1641,7 +1635,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:15+00:00",
      "listings": 2,
@@ -1928,7 +1922,10 @@
      "returned": "2026-10-24",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Questionable",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-04T20:52:18+00:00",
      "listings": 2,
      "new_injury": false,
@@ -2237,10 +2234,7 @@
      "returned": null,
      "state": "ended",
      "ended_with": "coach",
-     "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:15+00:00",
      "listings": 1,
      "new_injury": false,
@@ -2343,10 +2337,7 @@
      "returned": "2026-10-28",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-04T20:52:15+00:00",
      "listings": 4,
      "new_injury": false,
@@ -2532,7 +2523,10 @@
      "returned": "2026-10-26",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Questionable",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-04T20:52:25+00:00",
      "listings": 1,
      "new_injury": true,
@@ -3168,8 +3162,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Doubtful",
-      "game_date": "2026-12-10"
+      "status": "Questionable",
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:38+00:00",
      "listings": 1,
@@ -3192,7 +3186,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-04T20:52:41+00:00",
      "listings": 1,
@@ -3725,7 +3719,10 @@
      "returned": null,
      "state": "ended",
      "ended_with": "non_medical",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-04T23:40:22+00:00",
      "listings": 1,
      "new_injury": false,
@@ -4048,10 +4045,7 @@
      "returned": "2026-11-23",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Probable",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-05T23:39:38+00:00",
      "listings": 8,
      "new_injury": true,
@@ -4157,10 +4151,7 @@
      "returned": "2026-11-13",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-10"
-     },
+     "latest_listing": null,
      "first_observed": "2026-11-09T23:39:47+00:00",
      "listings": 2,
      "new_injury": true,
@@ -5163,7 +5154,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-17T23:39:46+00:00",
      "listings": 2,
@@ -5209,7 +5200,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-18T23:39:59+00:00",
      "listings": 2,
@@ -5295,7 +5286,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-19T23:40:02+00:00",
      "listings": 1,
@@ -5316,7 +5307,10 @@
      "returned": "2026-11-21",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-19T23:40:02+00:00",
      "listings": 1,
      "new_injury": true,
@@ -5481,7 +5475,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "Out",
-      "game_date": "2026-12-10"
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-20T23:40:05+00:00",
      "listings": 4,
@@ -5503,8 +5497,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Out",
-      "game_date": "2026-12-10"
+      "status": "Questionable",
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-20T23:40:05+00:00",
      "listings": 4,
@@ -5566,8 +5560,8 @@
      "state": "returned",
      "ended_with": "played",
      "latest_listing": {
-      "status": "Questionable",
-      "game_date": "2026-12-10"
+      "status": "Available",
+      "game_date": "2026-12-12"
      },
      "first_observed": "2026-11-21T23:39:29+00:00",
      "listings": 1,
@@ -5754,7 +5748,10 @@
      "returned": "2026-11-29",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-24T23:39:57+00:00",
      "listings": 2,
      "new_injury": true,
@@ -5857,7 +5854,10 @@
      "returned": "2026-12-06",
      "state": "returned",
      "ended_with": "non_medical",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-27T23:39:42+00:00",
      "listings": 3,
      "new_injury": true,
@@ -5917,7 +5917,10 @@
      "returned": "2026-11-30",
      "state": "returned",
      "ended_with": "played",
-     "latest_listing": null,
+     "latest_listing": {
+      "status": "Out",
+      "game_date": "2026-12-12"
+     },
      "first_observed": "2026-11-28T23:39:57+00:00",
      "listings": 1,
      "new_injury": true,
@@ -6335,14 +6338,14 @@
    ],
    "upcoming": [
     {
-     "player_id": 1629018,
-     "player": "Gary Trent Jr.",
+     "player_id": 1628398,
+     "player": "Kyle Kuzma",
      "team": "MIL",
-     "game_date": "2026-12-10",
+     "game_date": "2026-12-12",
      "status": "Out",
      "region": "groin",
      "injury_type": "soreness",
-     "first_observed": "2026-12-10T23:40:13+00:00"
+     "first_observed": "2026-12-11T23:40:04+00:00"
     },
     {
      "player_id": 1629029,
@@ -6362,7 +6365,7 @@
      "status": "Out",
      "region": "hamstring",
      "injury_type": "muscle_tendon",
-     "first_observed": "2026-12-10T23:40:13+00:00"
+     "first_observed": "2026-12-11T23:40:04+00:00"
     },
     {
      "player_id": 1629750,
@@ -6385,6 +6388,26 @@
      "first_observed": "2026-12-10T23:40:13+00:00"
     },
     {
+     "player_id": 1630540,
+     "player": "Miles McBride",
+     "team": "NYK",
+     "game_date": "2026-12-12",
+     "status": "Out",
+     "region": "groin",
+     "injury_type": "muscle_tendon",
+     "first_observed": "2026-12-11T23:40:04+00:00"
+    },
+    {
+     "player_id": 1641796,
+     "player": "Pelle Larsson",
+     "team": "MIA",
+     "game_date": "2026-12-12",
+     "status": "Doubtful",
+     "region": "ankle",
+     "injury_type": "ligament",
+     "first_observed": "2026-12-11T23:40:04+00:00"
+    },
+    {
      "player_id": 1642866,
      "player": "Joan Beringer",
      "team": "MIN",
@@ -6403,7 +6426,7 @@
    },
    "observations_from": "2026-10-20",
    "box_scores_through": "2026-12-08",
-   "reports": 52
+   "reports": 53
   },
   "wnba": {
    "season": null,
@@ -6434,7 +6457,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6458,7 +6481,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6482,7 +6505,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6506,7 +6529,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6530,7 +6553,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6554,7 +6577,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6578,7 +6601,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 5,
@@ -6602,7 +6625,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6626,7 +6649,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6650,7 +6673,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 8,
@@ -6674,7 +6697,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6698,7 +6721,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6722,7 +6745,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6746,7 +6769,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6770,7 +6793,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6794,7 +6817,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6818,7 +6841,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6842,7 +6865,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -6866,7 +6889,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6890,7 +6913,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6914,7 +6937,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6938,7 +6961,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6962,7 +6985,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -6979,17 +7002,17 @@
      "began_before_observations": true,
      "region": "shoulder",
      "injury_type": "other",
-     "games_missed": 9,
-     "last_missed": "2026-12-05",
+     "games_missed": 10,
+     "last_missed": "2026-12-10",
      "returned": null,
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7010,7 +7033,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7034,7 +7057,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7072,17 +7095,17 @@
      "began_before_observations": true,
      "region": "achilles",
      "injury_type": "muscle_tendon",
-     "games_missed": 9,
-     "last_missed": "2026-12-05",
+     "games_missed": 10,
+     "last_missed": "2026-12-10",
      "returned": null,
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
-     "listings": 8,
+     "listings": 9,
      "new_injury": false,
      "review": "weekly"
     },
@@ -7103,7 +7126,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7127,7 +7150,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7151,7 +7174,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7175,7 +7198,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 8,
@@ -7199,7 +7222,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7223,7 +7246,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7247,7 +7270,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7271,7 +7294,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7295,7 +7318,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7319,7 +7342,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 11,
@@ -7343,7 +7366,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7387,8 +7410,8 @@
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
-      "status": "questionable",
-      "observed": "2026-12-10"
+      "status": "out",
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7412,7 +7435,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7436,7 +7459,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7460,7 +7483,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 11,
@@ -7484,7 +7507,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-06T23:40:00+00:00",
      "listings": 8,
@@ -7508,7 +7531,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7532,7 +7555,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7556,7 +7579,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7580,7 +7603,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7604,7 +7627,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 10,
@@ -7628,7 +7651,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 9,
@@ -7652,7 +7675,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-06T23:40:00+00:00",
      "listings": 9,
@@ -7676,7 +7699,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-05T23:39:38+00:00",
      "listings": 9,
@@ -7700,7 +7723,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-07T23:40:02+00:00",
      "listings": 9,
@@ -7724,7 +7747,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-09T23:39:47+00:00",
      "listings": 8,
@@ -7748,7 +7771,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-11T23:39:48+00:00",
      "listings": 9,
@@ -7772,7 +7795,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-10T23:39:41+00:00",
      "listings": 6,
@@ -7796,7 +7819,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-17T23:39:46+00:00",
      "listings": 5,
@@ -7820,7 +7843,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-18T23:39:59+00:00",
      "listings": 6,
@@ -7837,41 +7860,17 @@
      "began_before_observations": false,
      "region": "knee",
      "injury_type": "other",
-     "games_missed": 5,
-     "last_missed": "2026-12-04",
+     "games_missed": 6,
+     "last_missed": "2026-12-10",
      "returned": null,
      "state": "listed",
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-19T23:40:02+00:00",
-     "listings": 4,
-     "new_injury": true,
-     "review": "weekly"
-    },
-    {
-     "id": "ncaa-mbb-4685686-20261118",
-     "player_id": 4685686,
-     "player": "Gus Yalden",
-     "team": "Vermont",
-     "conference": "America East",
-     "opened": "2026-11-18",
-     "began_before_observations": false,
-     "region": "leg",
-     "injury_type": "other",
-     "games_missed": 8,
-     "last_missed": "2026-12-06",
-     "returned": null,
-     "state": "listed",
-     "ended_with": null,
-     "latest_listing": {
-      "status": "questionable",
-      "observed": "2026-12-10"
-     },
-     "first_observed": "2026-11-18T23:39:59+00:00",
-     "listings": 8,
+     "listings": 5,
      "new_injury": true,
      "review": "weekly"
     },
@@ -7892,7 +7891,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-17T23:39:46+00:00",
      "listings": 6,
@@ -7916,7 +7915,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-23T23:39:33+00:00",
      "listings": 6,
@@ -7940,7 +7939,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-16T23:40:00+00:00",
      "listings": 4,
@@ -7964,7 +7963,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-20T23:40:05+00:00",
      "listings": 5,
@@ -7988,7 +7987,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-23T23:39:33+00:00",
      "listings": 4,
@@ -8012,7 +8011,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-24T23:39:57+00:00",
      "listings": 6,
@@ -8036,7 +8035,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-21T23:39:29+00:00",
      "listings": 6,
@@ -8060,7 +8059,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-25T23:39:48+00:00",
      "listings": 3,
@@ -8084,7 +8083,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-25T23:39:48+00:00",
      "listings": 6,
@@ -8108,7 +8107,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
      "listings": 4,
@@ -8132,7 +8131,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-28T23:39:57+00:00",
      "listings": 3,
@@ -8177,7 +8176,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
@@ -8201,7 +8200,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-01T23:41:45+00:00",
      "listings": 3,
@@ -8225,7 +8224,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
@@ -8249,7 +8248,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 2,
@@ -8273,7 +8272,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-29T23:39:40+00:00",
      "listings": 3,
@@ -8297,7 +8296,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 2,
@@ -8321,7 +8320,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-05T23:39:27+00:00",
      "listings": 1,
@@ -8345,7 +8344,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-04T23:39:29+00:00",
      "listings": 2,
@@ -8369,7 +8368,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-05T23:39:27+00:00",
      "listings": 1,
@@ -8393,7 +8392,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 1,
@@ -8417,7 +8416,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-03T22:16:37+00:00",
      "listings": 2,
@@ -8441,7 +8440,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-04T23:39:29+00:00",
      "listings": 2,
@@ -8465,7 +8464,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-07T23:39:19+00:00",
      "listings": 1,
@@ -8489,7 +8488,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-05T23:39:27+00:00",
      "listings": 1,
@@ -8513,7 +8512,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-07T23:39:19+00:00",
      "listings": 1,
@@ -8537,7 +8536,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-08T23:39:58+00:00",
      "listings": 1,
@@ -8561,7 +8560,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-07T23:39:19+00:00",
      "listings": 1,
@@ -8585,7 +8584,7 @@
      "ended_with": null,
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-12-07T23:39:19+00:00",
      "listings": 1,
@@ -8672,7 +8671,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 4,
@@ -9431,7 +9430,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-10T23:39:41+00:00",
      "listings": 2,
@@ -9565,6 +9564,27 @@
      "review": null
     },
     {
+     "id": "ncaa-mbb-4685686-20261118",
+     "player_id": 4685686,
+     "player": "Gus Yalden",
+     "team": "Vermont",
+     "conference": "America East",
+     "opened": "2026-11-18",
+     "began_before_observations": false,
+     "region": "leg",
+     "injury_type": "other",
+     "games_missed": 8,
+     "last_missed": "2026-12-06",
+     "returned": "2026-12-10",
+     "state": "returned",
+     "ended_with": "played",
+     "latest_listing": null,
+     "first_observed": "2026-11-18T23:39:59+00:00",
+     "listings": 8,
+     "new_injury": true,
+     "review": null
+    },
+    {
      "id": "ncaa-mbb-5142731-20261118",
      "player_id": 5142731,
      "player": "Tyran Stokes",
@@ -9665,7 +9685,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
      "listings": 2,
@@ -9689,7 +9709,7 @@
      "ended_with": "played",
      "latest_listing": {
       "status": "questionable",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-22T23:40:09+00:00",
      "listings": 1,
@@ -9734,7 +9754,7 @@
      "ended_with": "non_medical",
      "latest_listing": {
       "status": "out",
-      "observed": "2026-12-10"
+      "observed": "2026-12-11"
      },
      "first_observed": "2026-11-04T02:58:18+00:00",
      "listings": 7,
@@ -9936,13 +9956,15 @@
      "Matthew Hodge (Villanova) -> Matt Hodge, by last_initial",
      "Moe Odum (San Jose State) -> Maurice Odum, by last_initial"
     ],
-    "listed_out_but_playing": []
+    "listed_out_but_playing": [
+     "Nemanja Popovic (Memphis)"
+    ]
    },
    "observations_from": "2026-11-03",
-   "box_scores_through": "2026-12-09",
-   "snapshots": 44,
-   "listings_now": 157,
-   "matched_now": 142
+   "box_scores_through": "2026-12-10",
+   "snapshots": 45,
+   "listings_now": 158,
+   "matched_now": 143
   }
  }
 }
